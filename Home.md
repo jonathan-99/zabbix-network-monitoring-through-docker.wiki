@@ -1,0 +1,22 @@
+Welcome to the zabbix-network-monitoring-through-docker wiki!
+
+There are six stages to creating and deploying a docker network of container for zabbix.
+1. Create docker network.
+2. Create and run a (zabbix) mysql-server instance on the server.
+3. Create and run a zabbix-server-mysql instance on the server.
+4. Create and run a zabbix-web-apache-mysql instance on the server.
+5. Create and run a zabbix-snmptrap container on the server.
+6. Create and run a zabbix agent on a raspberry pi.
+
+Fault finding commands.
+ - docker container list
+ - docker image list
+ - docker ps
+
+Knowledge
+ - `-p X:Y` means "publish Guest (docker) port X on host Y port".
+ - zabbix needs ports 10051 (communication between agent and server), 161 (snmp) and a web page (usually 80 but you can change this.
+
+References - useful site and documents which fed into this.
+1. Install docker on a raspberry pi (`sudo apt-get install docker` doesn't work) - 
+`sudo apt-get install uidmap -y | sudo dockerd-rootless-setuptool.sh install`
