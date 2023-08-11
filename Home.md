@@ -4,7 +4,7 @@ There are six stages to creating and deploying a docker network of container for
 1. [Create docker network](https://github.com/jonathan-99/zabbix-network-monitoring-through-docker/wiki/Create-Docker-Network).
 2. Create and run a (zabbix) [mysql-server](https://github.com/jonathan-99/zabbix-network-monitoring-through-docker/wiki/Docker-mysql%E2%80%90server) instance on the server.
 3. Create and run a [zabbix-server-mysql](https://github.com/jonathan-99/zabbix-network-monitoring-through-docker/wiki/zabbix%E2%80%90server%E2%80%90mysql) instance on the server.
-4. Create and run a zabbix-web-apache-mysql instance on the server.
+4. Create and run a [zabbix-web-apache-mysql](https://github.com/jonathan-99/zabbix-network-monitoring-through-docker/wiki/zabbix%E2%80%90web%E2%80%90apache%E2%80%90mysql) instance on the server.
 5. Create and run a zabbix-snmptrap container on the server.
 6. Create and run a zabbix agent on a raspberry pi.
 
