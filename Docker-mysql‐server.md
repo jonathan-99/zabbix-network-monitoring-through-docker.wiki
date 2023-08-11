@@ -1,5 +1,5 @@
-`# docker run --name mysql-server -t \
-    -e MYSQL_DATABASE="zabbix" \
+`# docker run --name mysql-server -t \ <br> 
+    -e MYSQL_DATABASE="zabbix" \ <br>
     -e MYSQL_USER="zabbix" \
     -e MYSQL_PASSWORD="zabbix_pwd" \
     -e MYSQL_ROOT_PASSWORD="root_pwd" \
