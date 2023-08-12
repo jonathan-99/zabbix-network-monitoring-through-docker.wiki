@@ -14,7 +14,7 @@ Fault finding commands.
  - docker ps
 
 Knowledge
- - `-p X:Y` means "publish Guest (docker) port X on host Y port".
+ - `-p X:Y` means "publish Guest (docker) port X on host Y port". As I have multiple web-based applications running on one host (zabbix is just one). I will specify which host port I want to expose for the web-based GUI.
  - zabbix needs ports 10051 (communication between agent and server), 161 (snmp) and a web page (usually 80 but you can change this.
 
 References - useful site and documents which fed into this.
