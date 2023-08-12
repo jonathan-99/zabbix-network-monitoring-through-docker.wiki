@@ -9,7 +9,7 @@ There are six stages to creating and deploying a docker network of container for
 6. Create and run a zabbix agent on a raspberry pi.
 
 Fault finding commands.
- - docker container list
+ - `docker container ls -a` # note the `docker container list` can hide containers.
  - docker image list
  - docker ps
 
